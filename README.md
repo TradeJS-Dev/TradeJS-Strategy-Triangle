@@ -63,6 +63,12 @@ Primary research fields are grouped by purpose:
 yarn add @tradejs/strategy-triangle
 ```
 
+To install the latest verified preview, run:
+
+```bash
+yarn add @tradejs/strategy-triangle@beta
+```
+
 Register the package in `tradejs.config.ts`:
 
 ```ts
