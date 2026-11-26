@@ -1,6 +1,10 @@
 # @tradejs/strategy-triangle
 
-TradeJS strategy plugin providing `Triangle`.
+Triangle watches a range that narrows as price makes repeated contact with
+its boundaries. It looks for a break beyond one of the boundaries and can
+wait for a later candle to close outside the range.
+
+[See examples and configuration in the TradeJS Marketplace](https://tradejs.dev/marketplace/triangle).
 
 ## Strategy overview
 

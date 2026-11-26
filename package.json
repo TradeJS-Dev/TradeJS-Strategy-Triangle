@@ -1,7 +1,7 @@
 {
   "name": "@tradejs/strategy-triangle",
   "version": "0.1.2",
-  "description": "Ascending, descending, and symmetric triangle breakout strategy with converging boundary geometry for TradeJS.",
+  "description": "Looks for a breakout from a narrowing price range in TradeJS.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
   "engines": {
